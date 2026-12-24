@@ -1,0 +1,17 @@
+earn 10000000 from "Salary"
+
+budget 3000000 for "Food"
+
+spend 50000 for "Food" note "Lunch"
+spend 30000 for "Food" note "Coffee"
+
+spend 200000 for "Entertainment" note "Movie"
+
+check budget "Food"
+
+show balance
+show transactions
+show total expenses
+show total income
+
+spend 25000 * 2 for "Food" note "Dinner"
